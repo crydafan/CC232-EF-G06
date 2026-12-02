@@ -12,7 +12,7 @@ Y entre los tres se decidió el estandar a seguir en cada uno de los repositorio
 
 ## Formato de archivo
 
-Los datos de entrada son 3 imágenes PPM P3 (RGB) previamente alineadas, ya sea al momento de tomar las fotos con un trípode o usando software para el alineado de imágienes, de mismo tamaño (`width` y `height`) y de máximo valor (`maxval`) de 255. Para hacer las consultas de región, el archivo de entrada es un CSV con las columnas `id`, `x0`, `y0`, `x1`, `y1` usando intervalos semi-abiertos:
+Los datos de entrada son 3 imágenes PPM P3 (RGB) previamente alineadas, ya sea al momento de tomar las fotos con un trípode o usando software para el alineado de imágenes, de mismo tamaño (`width` y `height`) y de máximo valor (`maxval`) de 255. Para hacer las consultas de región, el archivo de entrada es un CSV con las columnas `id`, `x0`, `y0`, `x1`, `y1` usando intervalos semi-abiertos:
 
 $$
 R = [x_0, x_1) \times [y_0, y_1)
