@@ -30,9 +30,9 @@ Para los bordes del laplaciano se replicará el píxel del borde ("clamp-to-edge
 
 ## Reglas de desempate y manejo de errores
 
-- **Desempate del mínimo:** si dos píxeles dentro de un rectángulo tienen exactamente el mismo valor mínimo de calidad, se elegirá el de menor coordenada $y$ y, en caso de empate, menor coordenada $x$`.
-- **Registros inválidos en `regions.csv`:** si una fila tiene formato incorrecto, coordenadas fuera de rango o intervalo vacío ($x_0 \ge x_1$ o $y_0 \ge y_1$), se registrará en `quality.csv` con su `state` y motivo de rechazo sin modificar el estado ni los índices, y la ejecución continuará con las demás filas.
-- **Archivos ilegibles o corruptos:** si faltan archivos o el encabezado PPM no cumple (P3, dimensiones iguales, `maxval` de 255), el programa terminará con un código de salida distinto de cero.
+- Desempate del mínimo: si dos píxeles dentro de un rectángulo tienen exactamente el mismo valor mínimo de calidad, se elegirá el de menor coordenada $y$ y, en caso de empate, menor coordenada $x$`.
+- Registros inválidos en `regions.csv`: si una fila tiene formato incorrecto, coordenadas fuera de rango o intervalo vacío ($x_0 \ge x_1$ o $y_0 \ge y_1$), se registrará en `quality.csv` con su `state` y motivo de rechazo sin modificar el estado ni los índices, y la ejecución continuará con las demás filas.
+- Archivos ilegibles o corruptos: si faltan archivos o el encabezado PPM no cumple (P3, dimensiones iguales, `maxval` de 255), el programa terminará con un código de salida distinto de cero.
 
 ## Investigación de CS166, datos y pruebas
 
