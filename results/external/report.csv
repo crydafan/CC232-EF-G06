@@ -1,0 +1,10 @@
+metric,value,unit,notes
+mae_fused_vs_ref,N/A,level,sin referencia sintetica en modo run
+mae_mean_vs_ref,N/A,level,sin referencia sintetica en modo run
+saturated_pixels_fused,1,pixels,canales 0 o 255
+saturated_pixels_mean,0,pixels,canales 0 o 255
+valid_regions,6,count,regiones validas
+rejected_regions,3,count,regiones rechazadas
+components_count,1,count,componentes baja calidad
+quality_min_global,0.000000,score,minimo Q global
+quality_max_global,0.018683,score,maximo Q global

@@ -1,0 +1,4 @@
+size,saturated_fused,saturated_mean,min_quality,max_quality,elapsed_ns
+32,0,0,0.000004,0.004045,2378375
+64,0,0,0.000003,0.005009,6957125
+128,0,0,0.000001,0.004896,24024083
