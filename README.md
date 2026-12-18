@@ -2,9 +2,9 @@
 
 Este es el repositorio integrador del tema Exposure Fusion and Regional Queries ("Fusión de exposición y consultas por región") que se asignó al grupo 6, formado por:
 
-- Leonardo Gabriel Estacio Huaricapcha, rol A, repositorio privado: [CC232-EF-G06-ExposureFusion](https://github.com/crydafan/CC232-EF-G06-ExposureFusion)
-- Emanuelle Ethan Vitor Quispe, rol B
-- Yaimar Alexis Cabello Quevedo, rol C
+- Leonardo Gabriel Estacio Huaricapcha, rol A, repositorio privado: [CC232-EF-G06-Rol-A](https://github.com/crydafan/CC232-EF-G06-Rol-A)
+- Emanuelle Ethan Vitor Quispe, rol B, repositorio privado: [CC232-EF-G06-Rol-B](https://github.com/M-EthaN/CC232-EF-G06-Rol-B)
+- Yaimar Alexis Cabello Quevedo, rol C, repositorio privado: [CC232-EF-G06-Rol-C](https://github.com/Alesi4008/CC232-EF-G06-Rol-C)
 
 Y entre los tres se decidió el estandar a seguir en cada uno de los repositorios privados.
 
